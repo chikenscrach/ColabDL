@@ -12,10 +12,10 @@
 | [Gofile](https://gofile.io/) | 無限制 | 10 天 | |
 | [pixeldrain](https://pixeldrain.com/) | 10 GB | 60 天 | 需註冊 |
 | [VikingFile](https://vikingfile.com/) | 無限制 | 15 天 | |
-| [0807](https://0807.st/) | 10 GiB | 自訂；90 天未下載會刪除 | 免註冊；可設密碼／下載次數自毀 |
+| [Mocha](https://mocha.my) | 20 GB（免費方案） | 免費方案 30 天未下載即到期 | 需註冊並建立一般 API Key；可建立 24 小時分享連結 |
 | [Buzzheavier](https://buzzheavier.com/), [2](https://fuckingfast.net/), [3](https://bzzhr.co/) | 無限制 | 15 天 | |
 | [ZeroFS](https://zerofs.link/) | 無限制 | 30 天 | |
-| [Rootz](https://rootz.so/) | 25 GB | 7 天 | |
+| [DropDrive](https://dropdrive.org) | 100 GB（免費方案） | 最後一次下載後最多 60 天 | 預設匿名上傳；可使用帳號 Token |
 | [catbox](https://catbox.moe/) | 200 MB | 永久 | |
 | [Send.now](https://send.now/) | 100 GB | 30 天 | |
 | [Transfer.it](https://transfer.it/) | 無限制 | 90 天 | |
